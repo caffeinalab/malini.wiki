@@ -7,4 +7,4 @@ Attributes added:
 - `terms`: an array containing this post terms.
 
 Options:
-- `filter`: the attributes we want to retrieve; [see filter option syntax](other/filter-option-syntax).
+- `filter`: the attributes we want to retrieve; [see filter option syntax](https://github.com/caffeinalab/malini/wiki/filter-option-syntax).
